@@ -212,7 +212,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@better-auth/core@npm:1.7.5, @better-auth/core@npm:^1.7.5":
+"@better-auth/core@npm:1.7.16":
+  version: 1.7.16
+  resolution: "@better-auth/core@npm:1.7.16"
+  dependencies:
+    "@standard-schema/spec": "npm:^1.1.0"
+    zod: "npm:^4.5.4"
+  peerDependencies:
+    "@better-auth/utils": ^0.4.2 || ^0.5.0
+    "@better-fetch/fetch": 1.3.3
+    "@opentelemetry/api": ^1.9.0
+    better-call: 1.4.5
+    jose: ^6.1.0
+    kysely: ^0.28.5 || ^0.29.0
+    nanostores: ^1.0.1
+  peerDependenciesMeta:
+    "@opentelemetry/api":
+      optional: true
+  checksum: 10c0/0b07b6dfb79fbec7013a5e620b4a4ba6d72ee26075b2bb3e338a249f3b5b198cc5409f98d40e4373ee57c3fa2e73b47bd809b7e15f2410c10f780b18a69f4ab6
+  languageName: node
+  linkType: hard
+
+"@better-auth/core@npm:^1.7.5":
   version: 1.7.5
   resolution: "@better-auth/core@npm:1.7.5"
   dependencies:
@@ -234,64 +255,64 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@better-auth/drizzle-adapter@npm:1.7.5":
-  version: 1.7.5
-  resolution: "@better-auth/drizzle-adapter@npm:1.7.5"
+"@better-auth/drizzle-adapter@npm:1.7.16":
+  version: 1.7.16
+  resolution: "@better-auth/drizzle-adapter@npm:1.7.16"
   peerDependencies:
-    "@better-auth/core": ^1.7.5
-    "@better-auth/utils": 0.4.2
+    "@better-auth/core": ^1.7.16
+    "@better-auth/utils": ^0.4.2 || ^0.5.0
     drizzle-orm: ^0.45.2 || >=1.0.0-rc.1 <2.0.0
   peerDependenciesMeta:
     drizzle-orm:
       optional: true
-  checksum: 10c0/e1f54da3979bce38bd7c36484552cdeaeec193a985895601242dbb74876a7483b3f9f0a252401e39d57a413f1b5bd2c245fb0b6c56975d73298df3cc956b81b5
+  checksum: 10c0/fd47087619a58db5e14500733454c0958b671d38c047b730322a48989f9517ec942b3dd39c76fdb4001992082e6c7f1c269ddddc9de5c1602681583d88189e79
   languageName: node
   linkType: hard
 
-"@better-auth/kysely-adapter@npm:1.7.5":
-  version: 1.7.5
-  resolution: "@better-auth/kysely-adapter@npm:1.7.5"
+"@better-auth/kysely-adapter@npm:1.7.16":
+  version: 1.7.16
+  resolution: "@better-auth/kysely-adapter@npm:1.7.16"
   peerDependencies:
-    "@better-auth/core": ^1.7.5
-    "@better-auth/utils": 0.4.2
+    "@better-auth/core": ^1.7.16
+    "@better-auth/utils": ^0.4.2 || ^0.5.0
     kysely: ^0.28.17 || ^0.29.0
   peerDependenciesMeta:
     kysely:
       optional: true
-  checksum: 10c0/b8412f7157d615ccd9c7979492474685e929f0141f318968d6a1ce0410b467573bdbf701297771cc9be284753637640029ef53ffbe05dc2de34ad647e3769a01
+  checksum: 10c0/ac6d75ea39383374e5005384da742f81e76f5032815e471a3c92d31cc48de7dd75e342fb3e33b93352bf8a90b674c92cf9e8ae98d6fb229a6549b47e5363875a
   languageName: node
   linkType: hard
 
-"@better-auth/memory-adapter@npm:1.7.5":
-  version: 1.7.5
-  resolution: "@better-auth/memory-adapter@npm:1.7.5"
+"@better-auth/memory-adapter@npm:1.7.16":
+  version: 1.7.16
+  resolution: "@better-auth/memory-adapter@npm:1.7.16"
   peerDependencies:
-    "@better-auth/core": ^1.7.5
-    "@better-auth/utils": 0.4.2
-  checksum: 10c0/589b7360c2087fc708c92f97cfbbd88a090436b3e60e8116805d2de4e1d0eb947c87b759f7c30c7858df4adf55638267aeb0b62121a4ca10f1677f1cdc6bd1a2
+    "@better-auth/core": ^1.7.16
+    "@better-auth/utils": ^0.4.2 || ^0.5.0
+  checksum: 10c0/139ed21ff7e6a9ea3e5fb705071d3167324dcbd9739ac66cae4d233bf8a69f2930224f3cc6e11afcb93e5dea30a5ef1cedccc367e76433459bb6877a21fce3a5
   languageName: node
   linkType: hard
 
-"@better-auth/mongo-adapter@npm:1.7.5":
-  version: 1.7.5
-  resolution: "@better-auth/mongo-adapter@npm:1.7.5"
+"@better-auth/mongo-adapter@npm:1.7.16":
+  version: 1.7.16
+  resolution: "@better-auth/mongo-adapter@npm:1.7.16"
   peerDependencies:
-    "@better-auth/core": ^1.7.5
-    "@better-auth/utils": 0.4.2
+    "@better-auth/core": ^1.7.16
+    "@better-auth/utils": ^0.4.2 || ^0.5.0
     mongodb: ^6.0.0 || ^7.0.0
   peerDependenciesMeta:
     mongodb:
       optional: true
-  checksum: 10c0/ca53578eedd55df5d08e88ace1b710d23cc9b38c7003ea83a4023ea77629d9ddf57ada3020eb5138e2423b1e872c9cd05ffbbad3fc0977f210e55216ba979f65
+  checksum: 10c0/992d15bf3b1530f03a159597a880d1ebc03279dbf0cca40809de82487b3da8ba16fe0148eaa0dcf26a6f06f1e82056823bf5a4dd2f64dfdd935aafb70ab24d37
   languageName: node
   linkType: hard
 
-"@better-auth/prisma-adapter@npm:1.7.5":
-  version: 1.7.5
-  resolution: "@better-auth/prisma-adapter@npm:1.7.5"
+"@better-auth/prisma-adapter@npm:1.7.16":
+  version: 1.7.16
+  resolution: "@better-auth/prisma-adapter@npm:1.7.16"
   peerDependencies:
-    "@better-auth/core": ^1.7.5
-    "@better-auth/utils": 0.4.2
+    "@better-auth/core": ^1.7.16
+    "@better-auth/utils": ^0.4.2 || ^0.5.0
     "@prisma/client": ^5.0.0 || ^6.0.0 || ^7.0.0
     prisma: ^5.0.0 || ^6.0.0 || ^7.0.0
   peerDependenciesMeta:
@@ -299,27 +320,27 @@ __metadata:
       optional: true
     prisma:
       optional: true
-  checksum: 10c0/584f79f9b701622f753af851942c23315fa819d910820754c5361d7f89d836a9a556081ec6f1f6f7fcebbf7ef0fcf73c7d9610986b7e405eb77c1cb16a3c8f53
+  checksum: 10c0/9705aca7552fd56e307d27589ef86a48bc9887d7cc1774ed4edd5f1841064ca425ac1883cadb6fa3f6683757345c8fc471d5d6a5eb124568830dc920e3527657
   languageName: node
   linkType: hard
 
-"@better-auth/telemetry@npm:1.7.5":
-  version: 1.7.5
-  resolution: "@better-auth/telemetry@npm:1.7.5"
+"@better-auth/telemetry@npm:1.7.16":
+  version: 1.7.16
+  resolution: "@better-auth/telemetry@npm:1.7.16"
   peerDependencies:
-    "@better-auth/core": ^1.7.5
-    "@better-auth/utils": 0.4.2
-    "@better-fetch/fetch": 1.3.2
-  checksum: 10c0/29a25b4852ab5e9f1b8b4affa4a752ad8caee780585aebe8c5b836d2eedcc385321b9bc2e015e4c1b4def578feee0c836f1974c16b718067c4528a641e8ec7d1
+    "@better-auth/core": ^1.7.16
+    "@better-auth/utils": ^0.4.2 || ^0.5.0
+    "@better-fetch/fetch": 1.3.3
+  checksum: 10c0/fef420f5c4ebaf5f291800cf3a8bc67ed7ed0605dff67e55f8e1364e32c9201e7ae36f2d8eba84dabfa2a8f7d323eed22f52a205e9f94196b024d802de651d45
   languageName: node
   linkType: hard
 
-"@better-auth/utils@npm:0.4.2":
-  version: 0.4.2
-  resolution: "@better-auth/utils@npm:0.4.2"
+"@better-auth/utils@npm:0.5.1":
+  version: 0.5.1
+  resolution: "@better-auth/utils@npm:0.5.1"
   dependencies:
     "@noble/hashes": "npm:^2.0.1"
-  checksum: 10c0/1c39491a44ecfec5e54fc981f9f09f0c76fc8102b06b31fec1bdf4b7c53714f3a6929412af3075248a852df1268043eaab283f698e859542ee79a366f162aabf
+  checksum: 10c0/81f9b96ea79ef8f8fd2f9c3f92889cd0bab2712f972a203a19106785bc94cc286eb1e82cec6a1964688657b4e633f73b81bf0923e69d94f6f4c706acd7e1b0a9
   languageName: node
   linkType: hard
 
@@ -332,7 +353,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@better-fetch/fetch@npm:1.3.2, @better-fetch/fetch@npm:^1.3.1":
+"@better-fetch/fetch@npm:1.3.3":
+  version: 1.3.3
+  resolution: "@better-fetch/fetch@npm:1.3.3"
+  checksum: 10c0/10e995589a825b78b1a729934eba463fb2832b65b5e846bb7f8610a5b5dd64c853120d392e6948c895c4a484f6bc1a9566ccbf65daa460a79859d72a4521b067
+  languageName: node
+  linkType: hard
+
+"@better-fetch/fetch@npm:^1.3.1":
   version: 1.3.2
   resolution: "@better-fetch/fetch@npm:1.3.2"
   checksum: 10c0/f58099149868c65e05d965f590819fadb0fcce126ce5e4ada70753a69e94bc1d6e2e361a817e520efc243b87589a8ef14bc00e555412fab661f15218d8be116f
@@ -2498,7 +2526,7 @@ __metadata:
     "@zenstackhq/cli": "npm:^3.9.4"
     "@zenstackhq/orm": "npm:^3.9.4"
     "@zenstackhq/schema": "npm:^3.9.4"
-    better-auth: "npm:^1.7.5"
+    better-auth: "npm:^1.7.16"
     better-call: "npm:1.4.0"
     dotenv-cli: "npm:^11.0.0"
     pg: "npm:^8.23.0"
@@ -2630,7 +2658,7 @@ __metadata:
     "@types/pg": "npm:^8.23.1"
     "@vitest/runner": "npm:~4.1.11"
     "@vitest/snapshot": "npm:~4.1.11"
-    better-auth: "npm:^1.7.5"
+    better-auth: "npm:^1.7.16"
     msw: "npm:^2.15.0"
     pg: "npm:^8.23.0"
     stratal: "workspace:*"
@@ -3765,22 +3793,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"better-auth@npm:^1.7.5":
-  version: 1.7.5
-  resolution: "better-auth@npm:1.7.5"
+"better-auth@npm:^1.7.16":
+  version: 1.7.16
+  resolution: "better-auth@npm:1.7.16"
   dependencies:
-    "@better-auth/core": "npm:1.7.5"
-    "@better-auth/drizzle-adapter": "npm:1.7.5"
-    "@better-auth/kysely-adapter": "npm:1.7.5"
-    "@better-auth/memory-adapter": "npm:1.7.5"
-    "@better-auth/mongo-adapter": "npm:1.7.5"
-    "@better-auth/prisma-adapter": "npm:1.7.5"
-    "@better-auth/telemetry": "npm:1.7.5"
-    "@better-auth/utils": "npm:0.4.2"
-    "@better-fetch/fetch": "npm:1.3.2"
+    "@better-auth/core": "npm:1.7.16"
+    "@better-auth/drizzle-adapter": "npm:1.7.16"
+    "@better-auth/kysely-adapter": "npm:1.7.16"
+    "@better-auth/memory-adapter": "npm:1.7.16"
+    "@better-auth/mongo-adapter": "npm:1.7.16"
+    "@better-auth/prisma-adapter": "npm:1.7.16"
+    "@better-auth/telemetry": "npm:1.7.16"
+    "@better-auth/utils": "npm:0.5.1"
+    "@better-fetch/fetch": "npm:1.3.3"
     "@noble/ciphers": "npm:^2.2.0"
     "@noble/hashes": "npm:^2.2.0"
-    better-call: "npm:1.4.0"
+    better-call: "npm:1.4.5"
     defu: "npm:^6.1.4"
     jose: "npm:^6.2.3"
     kysely: "npm:^0.28.17 || ^0.29.0"
@@ -3789,7 +3817,7 @@ __metadata:
   peerDependencies:
     "@lynx-js/react": "*"
     "@prisma/client": ^5.0.0 || ^6.0.0 || ^7.0.0
-    "@sveltejs/kit": ^2.0.0
+    "@sveltejs/kit": ^2.0.0 || ^3.0.0
     "@tanstack/react-start": ^1.0.0
     "@tanstack/solid-start": ^1.0.0
     drizzle-kit: ">=0.31.4 || >=1.0.0-beta.1"
@@ -3842,7 +3870,7 @@ __metadata:
       optional: true
     vue:
       optional: true
-  checksum: 10c0/a8b09640f39cba86893d971c3666ddae247ef6882d7cc6b91b4867e2ebbe9cb4eda4925717388601712611e7abb81ad76dbdf4bf898a5695897836b5cff65a73
+  checksum: 10c0/d508d86c7eda4f7aadb5347b3bd222589f0dd611080e142da1e79eba84533fa0ebcd184497cc4a1d1f1a53e5fc4165941af2fcafa5f0998637fa9f16a2f8621d
   languageName: node
   linkType: hard
 
@@ -3860,6 +3888,23 @@ __metadata:
     zod:
       optional: true
   checksum: 10c0/394e2fae1c3be78af2aab1127c9ead4e465c1c66b6a4e26558a91eacbdd7da978e3bff6e07af3858b6ecd0be412c9a8265b2b06062da34a8771342b37dbaff73
+  languageName: node
+  linkType: hard
+
+"better-call@npm:1.4.5":
+  version: 1.4.5
+  resolution: "better-call@npm:1.4.5"
+  dependencies:
+    "@better-auth/utils": "npm:^0.5.0"
+    "@better-fetch/fetch": "npm:^1.3.1"
+    rou3: "npm:^0.9.1"
+    set-cookie-parser: "npm:^3.1.2"
+  peerDependencies:
+    zod: ^4.0.0
+  peerDependenciesMeta:
+    zod:
+      optional: true
+  checksum: 10c0/f6d855dc325ba3c71b8f2ae70042054457abf59e981bab635c3ff56d2edb1e5af965e85ea0ab5a30c51387cdec9268e012aabeaf8ba96ce7596aac1e31043a64
   languageName: node
   linkType: hard
 
